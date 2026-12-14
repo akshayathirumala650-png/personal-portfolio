@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Akshaya Thirumala, an ECE student interested in web development.">
+  <title>Akshaya Thirumala | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="#home">Akshaya<span>.</span></a>
+      <button class="menu-button" id="menuButton" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-content">
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1>Akshaya Thirumala</h1>
+        <h2>Electronics and Communication Engineering Student</h2>
+        <p class="intro">I am a student interested in web development and technology. I enjoy learning new skills and building practical projects.</p>
+        <div class="hero-actions">
+          <a class="button" href="#projects">View My Projects</a>
+          <a class="button button-outline" href="#contact">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container narrow">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h2 class="section-title">About Me</h2>
+        <p>I am pursuing Electronics and Communication Engineering at G. Narayanamma Institute of Technology and Science. I have basic knowledge of HTML and CSS, and I am currently learning JavaScript. I am interested in improving my programming and web development skills through hands-on projects.</p>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="education">
+      <div class="container narrow">
+        <p class="eyebrow">MY BACKGROUND</p>
+        <h2 class="section-title">Education</h2>
+        <article class="info-card">
+          <h3>G. Narayanamma Institute of Technology and Science</h3>
+          <p class="muted">Bachelor of Technology (B.Tech)</p>
+          <p>Branch: Electronics and Communication Engineering (ECE)</p>
+          <p>Expected graduation: 2028</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container narrow">
+        <p class="eyebrow">WHAT I'M LEARNING</p>
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-card"><h3>HTML</h3><p>Basic knowledge</p></div>
+          <div class="skill-card"><h3>CSS</h3><p>Basic knowledge</p></div>
+          <div class="skill-card"><h3>JavaScript</h3><p>Beginner</p></div>
+          <div class="skill-card"><h3>Java</h3><p>Programming fundamentals</p></div>
+          <div class="skill-card"><h3>MySQL</h3><p>Database fundamentals</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="projects">
+      <div class="container narrow">
+        <p class="eyebrow">WHAT I'VE WORKED ON</p>
+        <h2 class="section-title">My Projects</h2>
+        <article class="info-card project-card">
+          <div class="project-topline"><span class="project-tag">Academic Mini-Project</span><span class="project-tag">In Progress</span></div>
+          <h3>Automatic Weed Detection</h3>
+          <p>A software-based project that explores image processing techniques to distinguish weeds from crops in agricultural images. The project focuses on image preprocessing and segmentation using MATLAB.</p>
+          <p class="muted"><strong>Tools:</strong> MATLAB, image processing</p>
+        </article>
+        <article class="info-card project-card">
+          <div class="project-topline"><span class="project-tag">Web Development</span><span class="project-tag">Practice Project</span></div>
+          <h3>Personal Portfolio Website</h3>
+          <p>A responsive website created to present my introduction, education, skills and projects using HTML, CSS and JavaScript.</p>
+          <p class="muted"><strong>Tools:</strong> HTML, CSS, JavaScript</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container narrow">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h2 class="section-title">Contact Me</h2>
+        <p>If you would like to connect or discuss an opportunity, feel free to email me.</p>
+        <!-- Replace the placeholder below with your email address. -->
+        <a class="button" href="mailto:your.email@example.com">Email Me</a>
+        <div class="social-links">
+          <!-- Replace # with your actual profile links. -->
+          <a href="#" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="#" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container"><p>© <span id="year"></span> Akshaya Thirumala. Built with HTML, CSS and JavaScript.</p></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
